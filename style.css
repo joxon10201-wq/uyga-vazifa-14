@@ -1,0 +1,52 @@
+body {
+    background-color: black; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 30px;
+    margin: 0;
+}
+.main-title {
+    color: blue;
+    font-family: serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.container {
+    width: 450px;
+    height: 90px;
+    border: 3px solid blue; 
+    display: flex;         
+    align-items: center;  
+    padding:  5px;
+}
+
+.box {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.flex-start {
+    justify-content: flex-start;
+    gap: 10px;
+}
+.flex-end {
+    justify-content: flex-end;
+    gap: 10px;
+}
+.center {
+    justify-content: center;
+    gap: 10px;
+}
+.space-between {
+    justify-content: space-between;
+}
+.space-around {
+    justify-content: space-around;
+}
+.space-evenly {
+    justify-content: space-evenly;
+}
